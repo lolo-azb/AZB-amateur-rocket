@@ -113,7 +113,7 @@ The list of materials used for this system is available here: [See the materials
 
 ## Video and photos of the mechanism
 
-<video src="images/parachute-deployment/video-nose-cone-ejection.mp4" controls width="700"></video>
+[Watch the ejection video](images/parachute-deployment/video-nose-cone-ejection.mp4)
 
 <p>
   <img src="images/parachute-deployment/photo-servo-pinion-side.jpeg" alt="Photo of the mechanism" width="49%">
