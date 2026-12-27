@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/dfc7b8b3-c636-46e0-ab7a-ceeaa09b125a
+
 # Parachute ejection
 
 ## What the system does
