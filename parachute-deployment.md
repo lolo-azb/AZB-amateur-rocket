@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/dfc7b8b3-c636-46e0-ab7a-ceeaa09b125a
-
 # Parachute ejection
 
 ## What the system does
@@ -117,7 +113,7 @@ The list of materials used for this system is available here: [See the materials
 
 ## Video and photos of the mechanism
 
-[Watch the ejection video](images/parachute-deployment/video-nose-cone-ejection.mp4)
+https://github.com/user-attachments/assets/dfc7b8b3-c636-46e0-ab7a-ceeaa09b125a
 
 <p>
   <img src="images/parachute-deployment/photo-servo-pinion-side.jpeg" alt="Photo of the mechanism" width="49%">
